@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="grad48" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fffde7"/>
+      <stop offset="100%" style="stop-color:#fff59d"/>
+    </linearGradient>
+    <filter id="shadow48" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#00000033"/>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="40" height="40" rx="3" fill="url(#grad48)" stroke="#fbc02d" stroke-width="1" filter="url(#shadow48)"/>
+  <line x1="10" y1="14" x2="38" y2="14" stroke="#9e9e9e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="10" y1="22" x2="38" y2="22" stroke="#9e9e9e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="10" y1="30" x2="30" y2="30" stroke="#9e9e9e" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="40" cy="40" r="6" fill="#667eea"/>
+  <text x="40" y="43" text-anchor="middle" fill="white" font-size="8" font-weight="bold">+</text>
+</svg>

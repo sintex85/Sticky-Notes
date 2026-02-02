@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <linearGradient id="grad16" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fffde7"/>
+      <stop offset="100%" style="stop-color:#fff59d"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="14" height="14" rx="1" fill="url(#grad16)" stroke="#fbc02d" stroke-width="0.5"/>
+  <line x1="3" y1="5" x2="13" y2="5" stroke="#bdbdbd" stroke-width="0.5"/>
+  <line x1="3" y1="8" x2="13" y2="8" stroke="#bdbdbd" stroke-width="0.5"/>
+  <line x1="3" y1="11" x2="10" y2="11" stroke="#bdbdbd" stroke-width="0.5"/>
+</svg>

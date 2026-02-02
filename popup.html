@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sticky Notes</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📝 Sticky Notes</h1>
+      <p class="subtitle">Notas adhesivas para esta página</p>
+    </header>
+
+    <div class="current-url" id="currentUrl"></div>
+
+    <div class="actions">
+      <button id="addNoteBtn" class="btn btn-primary">
+        <span class="icon">+</span> Nueva Nota
+      </button>
+    </div>
+
+    <div class="notes-section">
+      <h2>Notas en esta página <span id="noteCount" class="badge">0</span></h2>
+      <div id="notesList" class="notes-list">
+        <p class="empty-state">No hay notas en esta página. ¡Crea una!</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <p>Total de notas guardadas: <span id="totalNotes">0</span></p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
